@@ -118,7 +118,7 @@ API:et är öppet men kan komma att kräva autentisering när det kommer i produ
 
 ## Hämta gård med TORAid
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard?toraid=23373
+> GET http://test.svenskaherrgardar.se/api/v1/gard?toraid= 23598
 
 ```
 [
@@ -141,7 +141,7 @@ API:et är öppet men kan komma att kräva autentisering när det kommer i produ
 
 ## Hämta gårdar med TORAid:n
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard?toraid=23373,23374
+> GET http://test.svenskaherrgardar.se/api/v1/gard?toraid= 23598, 24472
 
 ```
 [
@@ -335,7 +335,7 @@ API:et är öppet men kan komma att kräva autentisering när det kommer i produ
 
 ## Hämta gårdar med TORAid och poster
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard?toraid=23044&with=post
+> GET http://test.svenskaherrgardar.se/api/v1/gard?toraid= 24472&with=post
 
 ```
 [
