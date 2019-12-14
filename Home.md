@@ -1,6 +1,6 @@
 # Svenska herrgårdars API
 
-API:et är ett RESTfull API och har endast GET-metoder för att att konsumera data från Svenska herrgårdars databas. 
+Svenska herrgårdars har ett RESTfull API för att att konsumera data från Svenska herrgårdars databas. 
 
 API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. T ex tillhör gården en socken, vilken i sin tur tillhör ett härad och som då slutligen tillhör ett landskap.
 
