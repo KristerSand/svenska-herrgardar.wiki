@@ -64,7 +64,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 ]
 ```
 
-## Hämta gårdar med id:n
+## Hämta flera gårdar med id
 
 > GET http://svenskaherrgardar.se/api/v1/gard?id=3,4,67
 
@@ -138,7 +138,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 ]
 ```
 
-## Hämta gårdar med TORAid:n
+## Hämta flera gårdar med TORAid
 
 > GET http://svenskaherrgardar.se/api/v1/gard?toraid=23598,24472
 
@@ -175,7 +175,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 ]
 ```
 
-## Hämta gårdar med id:n och poster (ägarlängd)
+## Hämta gårdar med sina poster (ägarlängd) med id
 
 > GET http://svenskaherrgardar.se/api/v1/gard?id=24,25&with=post
 
@@ -332,7 +332,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 ]
 ```
 
-## Hämta gårdar med TORAid och poster
+## Hämta gårdar med sina poster med TORAid
 
 > GET http://svenskaherrgardar.se/api/v1/gard?toraid= 24472&with=post
 
