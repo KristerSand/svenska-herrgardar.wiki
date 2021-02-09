@@ -1,14 +1,13 @@
 # Svenska herrgårdars API
 
-Svenska herrgårdars har ett RESTfull API för att att konsumera data från Svenska herrgårdars databas. 
+Svenska herrgårdar har ett RESTfull API för att att konsumera data från Svenska herrgårdars databas. 
 
 API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. T ex tillhör gården en socken, vilken i sin tur tillhör ett härad och som då slutligen tillhör ett landskap.
 
-API:et är öppet men kan komma att kräva autentisering när det kommer i produktion. För tillfället finns det endast på test-sajten test.svenskaherrgardar.se.
 
 ## Hämta alla gårdar
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard
+> GET http://svenskaherrgardar.se/api/v1/gard
 
 ```
 [
@@ -44,7 +43,7 @@ API:et är öppet men kan komma att kräva autentisering när det kommer i produ
 
 ## Hämta en gård med id
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard/2
+> GET http://svenskaherrgardar.se/api/v1/gard/2
 
 ```
 [
@@ -67,7 +66,7 @@ API:et är öppet men kan komma att kräva autentisering när det kommer i produ
 
 ## Hämta gårdar med id:n
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard?id=3,4,67
+> GET http://svenskaherrgardar.se/api/v1/gard?id=3,4,67
 
 ```
 [
@@ -118,7 +117,7 @@ API:et är öppet men kan komma att kräva autentisering när det kommer i produ
 
 ## Hämta gård med TORAid
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard?toraid=23598
+> GET http://svenskaherrgardar.se/api/v1/gard?toraid=23598
 
 ```
 [
@@ -141,7 +140,7 @@ API:et är öppet men kan komma att kräva autentisering när det kommer i produ
 
 ## Hämta gårdar med TORAid:n
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard?toraid=23598,24472
+> GET http://svenskaherrgardar.se/api/v1/gard?toraid=23598,24472
 
 ```
 [
@@ -178,7 +177,7 @@ API:et är öppet men kan komma att kräva autentisering när det kommer i produ
 
 ## Hämta gårdar med id:n och poster (ägarlängd)
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard?id=24,25&with=post
+> GET http://svenskaherrgardar.se/api/v1/gard?id=24,25&with=post
 
 ```
 [
@@ -335,7 +334,7 @@ API:et är öppet men kan komma att kräva autentisering när det kommer i produ
 
 ## Hämta gårdar med TORAid och poster
 
-> GET http://test.svenskaherrgardar.se/api/v1/gard?toraid= 24472&with=post
+> GET http://svenskaherrgardar.se/api/v1/gard?toraid= 24472&with=post
 
 ```
 [
