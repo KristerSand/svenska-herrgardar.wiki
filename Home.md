@@ -5,7 +5,7 @@ Svenska herrgårdar har ett RESTfull API för att att konsumera data från Svens
 API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. T ex tillhör gården en socken, vilken i sin tur tillhör ett härad och som då slutligen tillhör ett landskap.
 
 
-## Hämta alla gårdar
+## Alla gårdar
 
 > GET http://svenskaherrgardar.se/api/v1/gard
 
@@ -41,7 +41,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
     },
 ```
 
-## Hämta en gård med id
+## En gård med id
 
 > GET http://svenskaherrgardar.se/api/v1/gard/2
 
@@ -64,7 +64,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 ]
 ```
 
-## Hämta flera gårdar med id
+## Flera gårdar med specifika id
 
 > GET http://svenskaherrgardar.se/api/v1/gard?id=3,4,67
 
@@ -72,7 +72,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 [
     {
         "id": 3,
-        "toraid": null,
+        "toraid": 1234l,
         "namn": "Alnaryd",
         "socken": {
             "namn": "Tving",
@@ -115,7 +115,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 ]
 ```
 
-## Hämta gård med TORAid
+## En gård med TORAid
 
 > GET http://svenskaherrgardar.se/api/v1/gard?toraid=23598
 
@@ -138,7 +138,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 ]
 ```
 
-## Hämta flera gårdar med TORAid
+## Flera gårdar med TORAid
 
 > GET http://svenskaherrgardar.se/api/v1/gard?toraid=23598,24472
 
@@ -175,7 +175,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 ]
 ```
 
-## Hämta gårdar med sina poster (ägarlängd) med id
+## Flera gårdar med sina poster (ägarlängd) med specifika id
 
 > GET http://svenskaherrgardar.se/api/v1/gard?id=24,25&with=post
 
