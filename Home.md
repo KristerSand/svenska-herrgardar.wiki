@@ -6,7 +6,7 @@ API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. 
 
 För att få med gårdens ägarlängd kan man lägga till `with=post`. T ex `http://svenskaherrgardar.se/api/v1/gard?with=post`. För att begränsa datamängden kan man lägga till attributen `offset` och `limit`.
 Exempel
-`http://svenskaherrgardar.se/api/v1/gard?with=post&offet=100&limit=100`.
+`http://svenskaherrgardar.se/api/v1/gard?with=post&offset=100&limit=100`.
 
 ## Alla gårdar
 
