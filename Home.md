@@ -4,7 +4,7 @@ Svenska herrgårdar har ett RESTfull API för att att konsumera data från Svens
 
 API:et returnerar ett json-respons. Responsen speglar relationerna i databasen. T ex tillhör gården en socken, vilken i sin tur tillhör ett härad och som då slutligen tillhör ett landskap.
 
-För att få med gårdens ägarlängd kan man lägga till with=post. T ex http://svenskaherrgardar.se/api/v1/gard?with=post.
+För att få med gårdens ägarlängd kan man lägga till `with=post`. T ex http://svenskaherrgardar.se/api/v1/gard?with=post.
 
 ## Alla gårdar
 
